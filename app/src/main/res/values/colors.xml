@@ -1,0 +1,15 @@
+<resources>
+    <color name="screen_green">#61D38A</color>
+    <color name="title_white">#F8FFF9</color>
+    <color name="text_white">#EAF9EC</color>
+    <color name="text_soft">#DDF5E2</color>
+    <color name="accent_orange">#FFB06A</color>
+    <color name="accent_red">#F26B63</color>
+    <color name="accent_green">#CFF46E</color>
+    <color name="bottom_panel">#D5F87A</color>
+    <color name="input_white">#F9FFF8</color>
+    <color name="input_border">#E4F3DC</color>
+    <color name="nav_red">#EE6A62</color>
+    <color name="nav_green">#68A63C</color>
+    <color name="nav_green_dark">#5F9934</color>
+</resources>

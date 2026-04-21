@@ -1,0 +1,118 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_green"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".EditTaskActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Изменить задачу"
+            android:textColor="@color/title_white"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_orange_circle"
+            android:padding="4dp"
+            android:src="@android:drawable/ic_media_previous"
+            android:backgroundTint="@android:color/white" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="397dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="34dp"
+        android:background="@drawable/bg_white_round"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:text="Заголовок задачи"
+        android:textColor="#8AA28F"
+        android:textSize="15sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="60dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_white_round"
+            android:drawableStart="@android:drawable/ic_lock_idle_alarm"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="16:30"
+            android:textColor="#8AA28F"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="75dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_white_round"
+            android:drawableStart="@android:drawable/ic_menu_today"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="14.01.2021"
+            android:textColor="#8AA28F"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="145dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_white_round"
+        android:gravity="top"
+        android:padding="12dp"
+        android:text="Описание задачи"
+        android:textColor="#8AA28F"
+        android:textSize="15sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="35dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_red_button"
+        android:gravity="center"
+        android:text="Удалить задачу"
+        android:textColor="@color/title_white"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:background="@drawable/bg_green_button"
+        android:gravity="center"
+        android:text="Записать задачу"
+        android:textColor="@color/title_white"
+        android:textSize="16sp" />
+
+</LinearLayout>

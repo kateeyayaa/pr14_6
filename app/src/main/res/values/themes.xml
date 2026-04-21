@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Variant6Visual" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/screen_green</item>
+        <item name="android:statusBarColor">@color/screen_green</item>
+        <item name="android:navigationBarColor">@color/screen_green</item>
+    </style>
+</resources>
